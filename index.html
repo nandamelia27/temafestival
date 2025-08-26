@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Festival Nusantara</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: Arial, sans-serif;
+      background: linear-gradient(135deg, #a0c4ff, #cdb4db);
+      color: #333;
+      overflow-x: auto; 
+    }
+    header {
+      font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+      text-align: center;
+      background: linear-gradient(90deg, darkblue, cornflowerblue);
+      color: white;
+      padding: 40px 20px;
+      animation: fadeInDown 1.2s ease-in-out;
+    }
+    header h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      animation: glow 2s infinite alternate;
+    }
+    p {
+      padding: 10px;
+    }
+    nav {
+      text-align: center;
+      background-color: rgba(25, 25, 112, 0.9);
+      padding: 12px;
+      animation: fadeInUp 1.3s ease-in-out;
+    }
+    nav a {
+      display: inline-block;
+      padding: 10px 20px;
+      margin: 0 5px;
+      text-decoration: none;
+      color: white;
+      font-size: large;
+      border-radius: 5px;
+      transition: all 0.4s ease;
+    }
+    nav a:hover {
+      background-color: cornflowerblue;
+      transform: scale(1.1);
+    }
+    main {
+      background: white;
+      margin: 30px auto;
+      padding: 30px;
+      max-width: 1200px;
+      border-radius: 12px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+      animation: fadeIn 1.5s ease-in-out;
+    }
+    main h2 {
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2em;
+      color: darkblue;
+    }
+    .festival-list {
+      display: flex;
+      justify-content: space-around;
+      gap: 25px;
+      list-style: none;
+      flex-wrap: nowrap; 
+    }
+    .festival-list li {
+      text-align: center;
+      font-size: 1.1em;
+      font-weight: bold;
+      background: #f9f9f9;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      opacity: 0;
+      transform: translateY(50px);
+      animation: slideUp 1s ease forwards;
+      min-width: 300px; 
+    }
+    .festival-list li:nth-child(1) { animation-delay: 0.3s; }
+    .festival-list li:nth-child(2) { animation-delay: 0.6s; }
+    .festival-list li:nth-child(3) { animation-delay: 0.9s; }
+
+    .festival-list img {
+      display: block;
+      margin: 0 auto 10px;
+      border-radius: 10px;
+      transition: transform 0.4s ease, box-shadow 0.4s ease;
+      width: 100%;
+      max-width: 280px;
+    }
+    .festival-list img:hover {
+      transform: scale(1.05) rotate(1deg);
+      box-shadow: 0 15px 25px rgba(0,0,0,0.3);
+    }
+    footer {
+      text-align: center;
+      background: linear-gradient(90deg, darkblue, cornflowerblue);
+      padding: 15px;
+      color: white;
+      font-size: 1.1em;
+      margin-top: 20px;
+      animation: fadeInUp 1.5s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+    @keyframes fadeInDown {
+      from {opacity: 0; transform: translateY(-30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes fadeInUp {
+      from {opacity: 0; transform: translateY(30px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes slideUp {
+      from {opacity: 0; transform: translateY(50px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+    @keyframes glow {
+      from {text-shadow: 0 0 5px #fff, 0 0 10px lightblue, 0 0 20px cornflowerblue;}
+      to {text-shadow: 0 0 15px #fff, 0 0 30px deepskyblue, 0 0 40px blue;}
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Festival Nusantara</h1>
+    <p><em><mark>Keindahan Budaya Indonesia</mark></em></p>
+    <nav>
+      <a href="index.html">Beranda</a> 
+      <a href="artikel.html">Artikel 1</a> 
+      <a href="artikel2.html">Artikel 2</a>
+      <a href="artikel3.html">Artikel 3</a>
+      <a href="profil.html">Profil</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Daftar Festival Populer di Indonesia</h2>
+    <ul class="festival-list">
+      <li>
+        <img src="festival danau toba.jpg" alt="danau toba">
+        Festival Danau Toba
+      </li>
+      <li>
+        <img src="ogoh ogoh bali.jpg" alt="ogoh-ogoh bali">
+        Festival Ogoh-Ogoh Bali
+      </li>
+      <li>
+        <img src="karapan sapi madura.webp" alt="karapan sapi">
+        Festival Karapan Sapi Madura
+      </li>
+    </ul>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Festival Nusantara</p>
+  </footer>
+</body>
+</html>
